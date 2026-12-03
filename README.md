@@ -1,4 +1,4 @@
-# Projet_Menu-caf-_visiteur
+# Projet_Menu-cafe_visiteur
 Un simple projet React "Café" qui affiche la liste des boissons dans un café ainsi que leurs détails , le contact du café , et statistiques basiques
 **** arborescence du projet ****
 projet /

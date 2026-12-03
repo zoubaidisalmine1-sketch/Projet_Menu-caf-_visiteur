@@ -1,0 +1,114 @@
+/* ================= STYLE PAPIER CARTON - TON CAFÉ ================= */
+
+body {
+  background-color: #EADFC8; /* Fond carton clair pour TOUTES les pages */
+  background-image:
+    radial-gradient(#d9c7a7 1px, transparent 1px),
+    radial-gradient(#d9c7a7 1px, transparent 1px);
+  background-size: 20px 20px;
+  background-position: 0 0, 10px 10px;
+  color: #4A3525; /* Texte marron foncé */
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+/* Pour que le carton prenne toute la hauteur, même sur une petite page */
+#root {
+  background-color: #EADFC8;
+  min-height: 100vh;
+}
+
+/* Tes cartes de boissons - papier crème, plus clair que le fond */
+.card {
+  background-color: #FFF8E7 !important;
+  border: 1px solid #C9B18C !important;
+}
+
+/* Ton bouton foncé "Découvrir nos boissons" */
+.btn-dark {
+  background-color: #6B4F2A !important;
+  border-color: #6B4F2A !important;
+}
+
+/* Ton bouton "Voir Tout Le Catalogue" */
+.btn-outline-dark {
+  color: #6B4F2A !important;
+  border-color: #6B4F2A !important;
+}
+
+.btn-outline-dark:hover {
+  background-color: #6B4F2A !important;
+  color: white !important;
+}
+
+/* Ta div À Propos qui était en bg-light */
+.bg-light {
+  background-color: #D9C7A7 !important;
+}
+
+/* Tes titres */
+h1, h2, h4 {
+  color: #4A3525;
+}
+
+/* ===== EFFET HOVER CARTES ===== */
+.card {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  cursor: pointer;
+  overflow: hidden;
+}
+
+.card:hover {
+  transform: translateY(-8px) scale(1.03);
+  box-shadow: 0 15px 30px rgba(92, 65, 35, 0.25) !important;
+}
+
+.card img {
+  transition: transform 0.4s ease;
+}
+
+.card:hover img {
+  transform: scale(1.08);
+}
+
+/* ===== OR BRILLANT SUR LES BORDS ===== */
+.card {
+  transition: all 0.3s ease;
+  border: 1px solid #e0d5c0;
+  cursor: pointer;
+  overflow: hidden;
+  position: relative;
+}
+
+.card:hover {
+  transform: translateY(-8px) scale(1.02);
+  border-color: #FFD700;
+
+  /* ===== OR DOUX ET FAIBLE ===== */
+.card {
+  transition: all 0.3s ease;
+  border: 1px solid #e8ddd0;
+  cursor: pointer;
+  overflow: hidden;
+  position: relative;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  border-color: #d4b98a;
+
+  /* LUMIÈRE DOUCE, PAS FORTE */
+  box-shadow: 
+    0 0 0 1px #f0ca89,
+    0 0 12px 2px rgba(212, 185, 138, 0.35),
+    0 8px 18px rgba(92, 65, 35, 0.10) !important;
+}
+
+.card img {
+  transition: transform 0.4s ease;
+}
+
+.card:hover img {
+  transform: scale(1.03);
+}
+}
